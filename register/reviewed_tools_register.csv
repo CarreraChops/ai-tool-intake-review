@@ -1,0 +1,7 @@
+tool_name,requested_by,risk_score,risk_tier,recommended_decision
+InternalAI-Assist,IT (internal build),1.9,Low,Approve. Standard periodic review (annual).
+ExternalChatTool,agarcia (Support),4.15,Critical,Default reject. Requires CISO/Compliance sign-off to proceed.
+ExternalCodeAssistant,mwong (Engineering),3.6,High,Escalate to Security + Legal review before approval.
+CRM AI Add-on (Vendor X),Sales Ops,2.75,Medium,Approve with conditions (DLP + monitoring). Re-review in 6 months.
+Fraud Detection API (Vendor Y),Risk Team,3.65,High,Escalate to Security + Legal review before approval.
+AI Meeting Notetaker,People Team,2.85,Medium,Approve with conditions (DLP + monitoring). Re-review in 6 months.

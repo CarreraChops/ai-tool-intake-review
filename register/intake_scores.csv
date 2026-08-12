@@ -1,0 +1,7 @@
+tool_name,requested_by,data_sensitivity,vendor_maturity,transparency,business_criticality,regulatory_exposure
+InternalAI-Assist,IT (internal build),2,5,4,3,2
+ExternalChatTool,agarcia (Support),5,2,2,3,4
+ExternalCodeAssistant,mwong (Engineering),4,3,2,4,3
+CRM AI Add-on (Vendor X),Sales Ops,3,4,3,3,3
+Fraud Detection API (Vendor Y),Risk Team,4,4,3,5,5
+AI Meeting Notetaker,People Team,3,3,3,2,3
